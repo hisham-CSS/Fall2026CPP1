@@ -213,6 +213,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42518b4c51a9b544d83202ce4a3a3a65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Life
+  pickupSound: {fileID: 8300000, guid: 2433ef9ba7345234c98b984f76ddff40, type: 3}
   lifeAmount: 3
 --- !u!61 &8312944149276601019
 BoxCollider2D:

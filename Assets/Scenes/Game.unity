@@ -1646,6 +1646,57 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 107.82759, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &859832923
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 859832925}
+  - component: {fileID: 859832924}
+  m_Layer: 0
+  m_Name: AudioPlayback
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &859832924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859832923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e652bf12505d294dbf203c238731d24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioPlayback
+  masterMixer: {fileID: 24300002, guid: c600515f1f5f24946aa690c106dc6a60, type: 2}
+  musicMixer: {fileID: -6615357321241087979, guid: c600515f1f5f24946aa690c106dc6a60, type: 2}
+  sfxMixer: {fileID: -6237037940667200466, guid: c600515f1f5f24946aa690c106dc6a60, type: 2}
+  jumpSound: {fileID: 8300000, guid: bdebb4f1243108246b75f3a546fdf2e7, type: 3}
+  fireSound: {fileID: 8300000, guid: e8930026e4e65ab4eae16bb57410b802, type: 3}
+  pauseSound: {fileID: 8300000, guid: 76b095ed793170b418e7383d805f9d33, type: 3}
+  stompSound: {fileID: 8300000, guid: d26e9d36fa8b01b44857d9166400dc45, type: 3}
+--- !u!4 &859832925
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859832923}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 59.85275, y: -124.20478, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &989738110
 GameObject:
   m_ObjectHideFlags: 0
@@ -3571,3 +3622,4 @@ SceneRoots:
   - {fileID: 258080383}
   - {fileID: 1968846174704284292}
   - {fileID: 1215699825}
+  - {fileID: 859832925}

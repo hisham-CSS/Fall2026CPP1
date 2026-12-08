@@ -66,6 +66,7 @@ public class CanvasManager : MonoBehaviour
             else
             {
                 SetMenu(MenuType.PauseMenu);
+                AudioPlayback.Instance.RequestOneShotSound(AudioPlayback.Instance.pauseSound, gameObject, AudioPlayback.Instance.sfxMixer);
             }
         }
     }

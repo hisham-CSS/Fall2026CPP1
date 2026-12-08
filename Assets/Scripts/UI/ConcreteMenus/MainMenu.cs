@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class MainMenu : BaseMenu
@@ -21,7 +22,7 @@ public class MainMenu : BaseMenu
             switch (button.name)
             {
                 case "Start":
-                    button.onClick.AddListener(() => JumpTo(MenuState.None));
+                    button.onClick.AddListener(() => SceneManager.LoadScene("Game"));
                     break;
                 case "Settings":
                     button.onClick.AddListener(() => JumpTo(MenuState.SettingsMenu));
