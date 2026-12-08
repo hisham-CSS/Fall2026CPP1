@@ -105,6 +105,7 @@ public class GameManager : MonoBehaviour
 
     public void SpawnPlayer(Vector3 pos)
     {
+        RestartStats();
         playerInstance = Instantiate(playerPrefab, pos, Quaternion.identity);
         UpdateCheckpoint(pos);
         OnPlayerSpawned?.Invoke(playerInstance);
@@ -118,6 +119,8 @@ public class GameManager : MonoBehaviour
     private void GameOver()
     {
         Debug.Log("Game Over Triggered");
+
+        SceneManager.LoadScene("GameOver");
         //game over scene switching logic can happen here
     }
 
@@ -125,5 +128,11 @@ public class GameManager : MonoBehaviour
     {
         playerInstance.transform.position = currentCheckpoint;
         OnPlayerRespawned?.Invoke(playerInstance);
+    }
+
+    void RestartStats()
+    {
+        lives = 3;
+        score = 0;
     }
 }

@@ -130,6 +130,7 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        AnimatorStateInfo stateInfo = anim.GetCurrentAnimatorStateInfo(0);
         gndChk.CheckGround();
 
         //collect inputs for current frame
@@ -181,8 +182,14 @@ public class PlayerController : MonoBehaviour
         if (fireInput)
         {
             anim.SetTrigger("attack");
+            Debug.LogError("PlayerController: Fire input detected");
+            rb.linearVelocityY = 0f; // Reset vertical velocity when firing
         }
-        anim.SetFloat("YVel", rb.linearVelocityY);
+        
+        if (!stateInfo.IsName("Attack") && !fireInput)
+        {
+            anim.SetFloat("YVel", rb.linearVelocityY);
+        }
     }
 
     void SpriteFlip(float moveX) => sr.flipX = (moveX < 0f);
